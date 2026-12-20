@@ -1,0 +1,12 @@
+{
+  "revision": "ad294eaacead15db499b740ea4122266dd2a81a2",
+  "safetensors_sha256": "44a2eef44aa13d9048a625ea289beb1ea5d709d7b2044f72134c974132644bf2",
+  "series": 9,
+  "context": 64,
+  "prediction_length": 12,
+  "num_samples": 100,
+  "seed": 20261216,
+  "finite": true,
+  "negative_samples": 0,
+  "quantile_crossings": 0
+}

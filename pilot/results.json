@@ -1,0 +1,391 @@
+{
+  "by_arm": {
+    "classical_reservoir": {
+      "n_vectors": 240,
+      "any_violation_rate": 1.0,
+      "identity_violation_rate": 1.0,
+      "negative_violation_rate": 0.0,
+      "bound_violation_rate": 0.0,
+      "median_magnitude": 0.04638135838269296,
+      "p90_magnitude": 0.08797601724911727,
+      "raw_mae": 8.21483893105479,
+      "projected_mae": 8.18572404372191,
+      "mae_change_pct": -0.3544182372561828,
+      "median_projection_distance": 0.029252395586510486
+    },
+    "quantum_exact": {
+      "n_vectors": 240,
+      "any_violation_rate": 1.0,
+      "identity_violation_rate": 1.0,
+      "negative_violation_rate": 0.0,
+      "bound_violation_rate": 0.0,
+      "median_magnitude": 0.04130881358966249,
+      "p90_magnitude": 0.08718672568340599,
+      "raw_mae": 8.273689171978287,
+      "projected_mae": 8.224745589785181,
+      "mae_change_pct": -0.5915569364011168,
+      "median_projection_distance": 0.027421704200323548
+    },
+    "quantum_shots_1024": {
+      "n_vectors": 240,
+      "any_violation_rate": 1.0,
+      "identity_violation_rate": 1.0,
+      "negative_violation_rate": 0.0,
+      "bound_violation_rate": 0.0,
+      "median_magnitude": 0.03503460722939704,
+      "p90_magnitude": 0.06525841273752778,
+      "raw_mae": 9.641396520196478,
+      "projected_mae": 9.690432155241618,
+      "mae_change_pct": 0.5085947346156934,
+      "median_projection_distance": 0.022963248371051324
+    },
+    "quantum_shots_256": {
+      "n_vectors": 240,
+      "any_violation_rate": 1.0,
+      "identity_violation_rate": 1.0,
+      "negative_violation_rate": 0.0,
+      "bound_violation_rate": 0.0,
+      "median_magnitude": 0.035476322728585044,
+      "p90_magnitude": 0.06500417468437614,
+      "raw_mae": 9.662653938529989,
+      "projected_mae": 9.714292759384598,
+      "mae_change_pct": 0.5344165400428867,
+      "median_projection_distance": 0.02383752250863508
+    },
+    "quantum_shots_64": {
+      "n_vectors": 240,
+      "any_violation_rate": 1.0,
+      "identity_violation_rate": 1.0,
+      "negative_violation_rate": 0.0,
+      "bound_violation_rate": 0.0,
+      "median_magnitude": 0.03869038534577142,
+      "p90_magnitude": 0.06941443237505092,
+      "raw_mae": 9.662573070933531,
+      "projected_mae": 9.710006602873667,
+      "mae_change_pct": 0.49089959363746904,
+      "median_projection_distance": 0.02551695872474565
+    },
+    "ridge": {
+      "n_vectors": 240,
+      "any_violation_rate": 1.0,
+      "identity_violation_rate": 1.0,
+      "negative_violation_rate": 0.0,
+      "bound_violation_rate": 0.0,
+      "median_magnitude": 0.029928221286538118,
+      "p90_magnitude": 0.07242417141409864,
+      "raw_mae": 8.025789470320705,
+      "projected_mae": 8.005738945002934,
+      "mae_change_pct": -0.24982620578221768,
+      "median_projection_distance": 0.020929885746582125
+    },
+    "ridge_bottom_up": {
+      "n_vectors": 240,
+      "any_violation_rate": 0.0,
+      "identity_violation_rate": 0.0,
+      "negative_violation_rate": 0.0,
+      "bound_violation_rate": 0.0,
+      "median_magnitude": 6.590132874124219e-17,
+      "p90_magnitude": 1.390991483849272e-16,
+      "raw_mae": 7.88065642913659,
+      "projected_mae": 7.880656429136578,
+      "mae_change_pct": -1.5778505239523664e-13,
+      "median_projection_distance": 8.251174058093395e-16
+    },
+    "seasonal_naive": {
+      "n_vectors": 240,
+      "any_violation_rate": 0.0,
+      "identity_violation_rate": 0.0,
+      "negative_violation_rate": 0.0,
+      "bound_violation_rate": 0.0,
+      "median_magnitude": 6.818024869191081e-17,
+      "p90_magnitude": 1.3008446288603184e-16,
+      "raw_mae": 10.758245524458717,
+      "projected_mae": 10.758245524458719,
+      "mae_change_pct": 1.651158486169263e-14,
+      "median_projection_distance": 8.025655001810409e-16
+    }
+  },
+  "by_horizon": {
+    "classical_reservoir": {
+      "1": {
+        "any_violation_rate": 1.0,
+        "median_identity": 0.03371353920563998,
+        "raw_mae": 5.680755874501355,
+        "projected_mae": 5.5981937142893905
+      },
+      "7": {
+        "any_violation_rate": 1.0,
+        "median_identity": 0.06015583171230333,
+        "raw_mae": 10.748921987608222,
+        "projected_mae": 10.77325437315443
+      }
+    },
+    "quantum_exact": {
+      "1": {
+        "any_violation_rate": 1.0,
+        "median_identity": 0.029822026932438454,
+        "raw_mae": 5.683520372144122,
+        "projected_mae": 5.575740655242156
+      },
+      "7": {
+        "any_violation_rate": 1.0,
+        "median_identity": 0.060291307095689736,
+        "raw_mae": 10.86385797181245,
+        "projected_mae": 10.873750524328205
+      }
+    },
+    "quantum_shots_1024": {
+      "1": {
+        "any_violation_rate": 1.0,
+        "median_identity": 0.02831893668331569,
+        "raw_mae": 8.345077332710279,
+        "projected_mae": 8.401957319580657
+      },
+      "7": {
+        "any_violation_rate": 1.0,
+        "median_identity": 0.04261688597059864,
+        "raw_mae": 10.937715707682681,
+        "projected_mae": 10.978906990902582
+      }
+    },
+    "quantum_shots_256": {
+      "1": {
+        "any_violation_rate": 1.0,
+        "median_identity": 0.029625239383873916,
+        "raw_mae": 8.34734403743576,
+        "projected_mae": 8.401926082930693
+      },
+      "7": {
+        "any_violation_rate": 1.0,
+        "median_identity": 0.04355460539972175,
+        "raw_mae": 10.977963839624215,
+        "projected_mae": 11.0266594358385
+      }
+    },
+    "quantum_shots_64": {
+      "1": {
+        "any_violation_rate": 1.0,
+        "median_identity": 0.03189122997659169,
+        "raw_mae": 8.388625788925868,
+        "projected_mae": 8.429288298749913
+      },
+      "7": {
+        "any_violation_rate": 1.0,
+        "median_identity": 0.04629450624666058,
+        "raw_mae": 10.936520352941198,
+        "projected_mae": 10.99072490699742
+      }
+    },
+    "ridge": {
+      "1": {
+        "any_violation_rate": 1.0,
+        "median_identity": 0.017643502478347083,
+        "raw_mae": 5.498831215746395,
+        "projected_mae": 5.479473785069446
+      },
+      "7": {
+        "any_violation_rate": 1.0,
+        "median_identity": 0.05530962214314248,
+        "raw_mae": 10.552747724895012,
+        "projected_mae": 10.532004104936421
+      }
+    },
+    "ridge_bottom_up": {
+      "1": {
+        "any_violation_rate": 0.0,
+        "median_identity": 6.590132874124219e-17,
+        "raw_mae": 5.421523471525105,
+        "projected_mae": 5.421523471525093
+      },
+      "7": {
+        "any_violation_rate": 0.0,
+        "median_identity": 6.601557128833681e-17,
+        "raw_mae": 10.339789386748077,
+        "projected_mae": 10.339789386748063
+      }
+    },
+    "seasonal_naive": {
+      "1": {
+        "any_violation_rate": 0.0,
+        "median_identity": 6.818024869191081e-17,
+        "raw_mae": 10.969300703871415,
+        "projected_mae": 10.969300703871413
+      },
+      "7": {
+        "any_violation_rate": 0.0,
+        "median_identity": 6.818024869191081e-17,
+        "raw_mae": 10.547190345046022,
+        "projected_mae": 10.547190345046026
+      }
+    }
+  },
+  "abstention": {
+    "quantum_exact": {
+      "0.0": {
+        "coverage": 0.0,
+        "fallback_rate": 1.0,
+        "mae_with_fallback": 7.88065642913659
+      },
+      "0.01": {
+        "coverage": 0.020833333333333332,
+        "fallback_rate": 0.9791666666666666,
+        "mae_with_fallback": 7.883739513590129
+      },
+      "0.03": {
+        "coverage": 0.2833333333333333,
+        "fallback_rate": 0.7166666666666667,
+        "mae_with_fallback": 7.954099386244775
+      },
+      "0.05": {
+        "coverage": 0.6208333333333333,
+        "fallback_rate": 0.37916666666666665,
+        "mae_with_fallback": 8.052999892701118
+      },
+      "0.1": {
+        "coverage": 0.9333333333333333,
+        "fallback_rate": 0.06666666666666665,
+        "mae_with_fallback": 8.19367560509282
+      }
+    },
+    "quantum_shots_64": {
+      "0.0": {
+        "coverage": 0.0,
+        "fallback_rate": 1.0,
+        "mae_with_fallback": 7.88065642913659
+      },
+      "0.01": {
+        "coverage": 0.020833333333333332,
+        "fallback_rate": 0.9791666666666666,
+        "mae_with_fallback": 7.97714536408652
+      },
+      "0.03": {
+        "coverage": 0.30416666666666664,
+        "fallback_rate": 0.6958333333333333,
+        "mae_with_fallback": 8.653051736200315
+      },
+      "0.05": {
+        "coverage": 0.7083333333333334,
+        "fallback_rate": 0.29166666666666663,
+        "mae_with_fallback": 9.301314245046838
+      },
+      "0.1": {
+        "coverage": 0.9916666666666667,
+        "fallback_rate": 0.008333333333333304,
+        "mae_with_fallback": 9.674571489838476
+      }
+    },
+    "quantum_shots_256": {
+      "0.0": {
+        "coverage": 0.0,
+        "fallback_rate": 1.0,
+        "mae_with_fallback": 7.88065642913659
+      },
+      "0.01": {
+        "coverage": 0.020833333333333332,
+        "fallback_rate": 0.9791666666666666,
+        "mae_with_fallback": 7.954236750254424
+      },
+      "0.03": {
+        "coverage": 0.3875,
+        "fallback_rate": 0.6125,
+        "mae_with_fallback": 8.72332506235104
+      },
+      "0.05": {
+        "coverage": 0.7666666666666667,
+        "fallback_rate": 0.23333333333333328,
+        "mae_with_fallback": 9.51424964300323
+      },
+      "0.1": {
+        "coverage": 0.9958333333333333,
+        "fallback_rate": 0.004166666666666652,
+        "mae_with_fallback": 9.689842112009687
+      }
+    },
+    "quantum_shots_1024": {
+      "0.0": {
+        "coverage": 0.0,
+        "fallback_rate": 1.0,
+        "mae_with_fallback": 7.88065642913659
+      },
+      "0.01": {
+        "coverage": 0.029166666666666667,
+        "fallback_rate": 0.9708333333333333,
+        "mae_with_fallback": 7.9693498550546735
+      },
+      "0.03": {
+        "coverage": 0.3875,
+        "fallback_rate": 0.6125,
+        "mae_with_fallback": 8.83423050934369
+      },
+      "0.05": {
+        "coverage": 0.7708333333333334,
+        "fallback_rate": 0.22916666666666663,
+        "mae_with_fallback": 9.555134341553867
+      },
+      "0.1": {
+        "coverage": 1.0,
+        "fallback_rate": 0.0,
+        "mae_with_fallback": 9.690432155241618
+      }
+    }
+  },
+  "runtime_seconds": 14.631,
+  "config": {
+    "seeds": [
+      11,
+      23,
+      37,
+      41,
+      53
+    ],
+    "length": 260,
+    "train_end": 170,
+    "test_origins": [
+      190,
+      192,
+      194,
+      196,
+      198,
+      200,
+      202,
+      204,
+      206,
+      208,
+      210,
+      212,
+      214,
+      216,
+      218,
+      220,
+      222,
+      224,
+      226,
+      228,
+      230,
+      232,
+      234,
+      236
+    ],
+    "horizons": [
+      1,
+      7
+    ],
+    "shot_grid": [
+      64,
+      256,
+      1024
+    ],
+    "tolerances": [
+      0.0,
+      0.01,
+      0.03,
+      0.05,
+      0.1
+    ],
+    "qubits": 4,
+    "simulator": "exact NumPy statevector, independent finite-shot observable sampling",
+    "foundation_model_arm": "not included in pilot",
+    "hardware": "not used"
+  },
+  "raw_records_sha256": "7ac56ea3e7a632d0e88cfd8e9024f4467c41fb932805179b3718044eecbcecfb"
+}

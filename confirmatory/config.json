@@ -1,0 +1,122 @@
+{
+  "analysis": {
+    "alpha": 0.05,
+    "minimum_detectable_magnitude_difference": 0.01,
+    "multiplicity": "Holm control across primary contrasts",
+    "power_target": 0.8,
+    "primary_contrasts": [
+      "quantum_exact vs ridge_independent",
+      "quantum_exact vs classical_reservoir",
+      "quantum_shared_shots_64 vs quantum_exact"
+    ],
+    "uncertainty": "cluster bootstrap by dataset series/hierarchy and origin block; seed as random/block factor for synthetic"
+  },
+  "arms": [
+    "seasonal_naive",
+    "ridge_independent",
+    "ridge_bottom_up",
+    "classical_reservoir",
+    "chronos_t5_base_zero_shot",
+    "quantum_exact",
+    "quantum_shared_shots_64",
+    "quantum_shared_shots_256",
+    "quantum_shared_shots_1024"
+  ],
+  "datasets": {
+    "public_optional_bounded": "Traffic, only after bound semantics and licence are verified from source documentation",
+    "public_primary": "Labour (Nixtla HierarchicalData)",
+    "public_secondary": "US Census Building Permits Survey state monthly units (replaced TourismLarge 2026-12-16, Saby approved)",
+    "redistribution": "download scripts and aggregate results only until underlying dataset licences are verified",
+    "synthetic_confirmatory": {
+      "fresh_seeds_only": true,
+      "pilot_seeds_excluded": [
+        11,
+        23,
+        37,
+        41,
+        53
+      ]
+    },
+    "bps": {
+      "window": "2000-01 to 2026-10",
+      "months": 322,
+      "bottom_series": 204,
+      "nodes": 325,
+      "manifest": "acquisition/bps/manifest-2000-2026.sha256",
+      "manifest_sha256": "a53920a11b1e7a6305d4f781acc24230e1e03afff097bed0e9e96a99eb8ddb63",
+      "identity": "exactly zero residuals in acquisition check"
+    }
+  },
+  "exclusions": "No silent exclusion. Invalid, missing, non-numeric, truncated, and non-converged outputs counted and reported separately.",
+  "foundation_model": {
+    "context": "record context length, sample count, quantile extraction, and seed",
+    "licence": "Apache-2.0 (model card checked 2026-12-16)",
+    "primary": "amazon/chronos-t5-base",
+    "revision": "ad294eaacead15db499b740ea4122266dd2a81a2",
+    "model_safetensors_sha256": "44a2eef44aa13d9048a625ea289beb1ea5d709d7b2044f72134c974132644bf2",
+    "scope": "secondary subset: every 5th origin, 48 origins per public dataset, all series",
+    "context_cap_months": 120,
+    "samples": 20,
+    "max_batch_series": 8,
+    "seed": 20261216,
+    "smoke_test": "passed 2026-12-16, acquisition/chronos-smoke-test.json"
+  },
+  "minimum_paired_vectors_per_dataset_horizon": 240,
+  "optional_arm": "TimesFM 2.5 zero-shot, only if Chronos arm completes and checkpoint revision is pinned",
+  "primary_endpoint": "paired normalised raw violation magnitude before repair",
+  "quantiles": [
+    0.1,
+    0.5,
+    0.9
+  ],
+  "quantum": {
+    "finite_shot": "shared-shot bitstring sampling for all Z and ZZ expectations",
+    "hardware": "excluded unless access, device, calibration window, cost, and repeatability are verified before freezing",
+    "qubits": 4,
+    "shot_grid": [
+      64,
+      256,
+      1024
+    ],
+    "simulator": "exact statevector"
+  },
+  "secondary_endpoints": [
+    "any-violation rate",
+    "violation by constraint family",
+    "raw and projected MAE",
+    "pinball loss",
+    "interval coverage and width",
+    "quantile crossing",
+    "monotonicity violation",
+    "projection distance",
+    "abstention coverage-risk",
+    "training failure",
+    "runtime and shot cost"
+  ],
+  "status": "pre-registration timestamped on OSF 2026-12-17; embargo approval pending; confirmatory generation may proceed under frozen design",
+  "stopping_rule": "Fixed sample. No optional stopping, no pilot-seed reuse, no outcome-dependent arm or dataset dropping.",
+  "tolerances": [
+    0.0,
+    0.01,
+    0.03,
+    0.05,
+    0.1
+  ],
+  "acquisition": {
+    "bundle_sha256": "6512d9aa80f111ee26480bc6f3f4eb3b5655d4ceecc384933100edc85adf704b",
+    "identity_checks": "acquisition/identity-checks.json",
+    "report": "acquisition/acquisition-report.md",
+    "traffic": "excluded until bound semantics and licence verified"
+  },
+  "preregistration": {
+    "registry": "OSF Registries, Open-Ended Registration",
+    "url": "https://osf.io/6wehb/overview",
+    "id": "6wehb",
+    "date_registered": "2026-12-17T00:18 America/New_York (as shown by OSF)",
+    "doi": "none issued yet, pending embargo approval",
+    "embargo_end": "2030-12-16",
+    "status": "Pending Embargo Approval",
+    "license": "CC-BY 4.0",
+    "foreknowledge": "Authors have observed the data, but have not performed the proposed analyses"
+  }
+}
